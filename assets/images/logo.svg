@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#1565C0"/><g transform="translate(512 512) scale(0.92) translate(-534 -523)">
+  <path fill="#fff" fill-rule="evenodd" d="M230 712H594a58 58 0 0 1 0 116H230a58 58 0 0 1 0-116ZM236 748a22 22 0 1 0 0 44a22 22 0 1 0 0-44ZM412 748a22 22 0 1 0 0 44a22 22 0 1 0 0-44ZM588 748a22 22 0 1 0 0 44a22 22 0 1 0 0-44Z"/>
+  <path fill="#fff" fill-rule="evenodd" d="M212 530H322V400a36 36 0 0 1 36-36H468a36 36 0 0 1 34 25L548 530H596a36 36 0 0 1 36 36V648a36 36 0 0 1-36 36H212a36 36 0 0 1-36-36V566a36 36 0 0 1 36-36ZM378 420V530H488L452 420Z"/>
+  <path fill="none" stroke="#FFB300" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" d="M596 500L668 246L826 452"/>
+  <path fill="#FFB300" d="M770 486H872a20 20 0 0 1 20 20V560C892 630 842 676 772 676H714a16 16 0 0 1-12-27L742 606V514a28 28 0 0 1 28-28Z"/></g></svg>
